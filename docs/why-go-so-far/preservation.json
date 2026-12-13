@@ -1,0 +1,37 @@
+[
+  {
+    "source": "/home/helper/work/jd-wise-men-dec13/revision-readability/content.json",
+    "file": "app/lessons/why-go-so-far/content.json",
+    "sha256": "ed4f9304a9ecd7b0ae6c441b5aa1f96e2bd087aa73ad57871e8f7db032d40ae5"
+  },
+  {
+    "source": "/home/helper/work/jd-wise-men-dec13/revision-readability/scripture.json",
+    "file": "app/lessons/why-go-so-far/scripture.json",
+    "sha256": "4144e1915808842bd0dbc9c64b6aa4c680b8efb0811fb44a5d7e674005fc939d"
+  },
+  {
+    "source": "/home/helper/work/jd-wise-men-dec13/revision-readability/puzzles.json",
+    "file": "app/lessons/why-go-so-far/puzzles.json",
+    "sha256": "8a092bde58e0693b0175088a29b7037ebbf6e781fc18df62eb537b1b525ad9bc"
+  },
+  {
+    "source": "/home/helper/work/jd-wise-men-dec13/revision-readability/worship-coloring.png",
+    "file": "public/images/lessons/why-go-so-far/worship-coloring.png",
+    "sha256": "410ad0c75ca86621e32d8f58ac39fd7f5b31972de4a01095c55ca8627be22371"
+  },
+  {
+    "source": "/home/helper/work/jd-wise-men-dec13/revision-readability/output/All-This-Way-EN-LETTER-LONG-EDGE.pdf",
+    "file": "public/printables/why-go-so-far/All-This-Way-EN-LETTER-LONG-EDGE.pdf",
+    "sha256": "c8b282e65380baf5bba842642fd26738767e53f0c5e0a5e6f0b7448b5694db10"
+  },
+  {
+    "source": "/home/helper/work/jd-wise-men-dec13/revision-readability/output/All-This-Way-RU-LETTER-LONG-EDGE.pdf",
+    "file": "public/printables/why-go-so-far/All-This-Way-RU-LETTER-LONG-EDGE.pdf",
+    "sha256": "53242738ca360c1f3f38c455226e45f3470634ac1b5edc7104d6c872e2f85bcf"
+  },
+  {
+    "source": "/home/helper/work/jd-wise-men-dec13/revision-readability/output/All-This-Way-TEACHER-ANSWERS-EN-RU.pdf",
+    "file": "public/printables/why-go-so-far/All-This-Way-TEACHER-ANSWERS-EN-RU.pdf",
+    "sha256": "722de10bf5732e39c0acdb831476cffcf68584574d862e1030420b42ff8c26ac"
+  }
+]

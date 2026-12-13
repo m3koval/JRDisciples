@@ -71,6 +71,9 @@ jobs:
       - name: Check offline bundle integrity guard
         run: node scripts/test-app-bundle-integrity.mjs
 
+      - name: Check wise men source preservation and puzzles
+        run: npm run check:wise-men
+
       - name: Build production bundle
         run: npm run build
 

@@ -23,6 +23,7 @@ export interface Lesson {
 }
 
 export const lessonTopics: LessonTopic[] = [
+  { href: "/lessons/why-go-so-far", image: "/images/lessons/why-go-so-far/worship-coloring.png", title: "Why go so far?", desc: "Matthew 2:1–12 — Follow the wise men, crack a coordinate code, find ten treasures, and plan a different route. Includes the printable booklet.", color: "#205e57", sections: 5, emoji: "⭐" },
   { href: "/lessons/clean-inside-outside", image: "/images/lessons/clean-inside-outside/timmy/camel.png", title: "Timmy’s Gold Stars", desc: "Matthew 23:13–36 — Can religious activity hide disobedience? Meet Timmy, discover Jesus’ vivid warnings, and practice justice, mercy and faithfulness.", color: "#175546", sections: 5, emoji: "🐪" },
   { href: "/lessons/words-and-deeds", image: "/images/lessons/words-and-deeds/cover.webp", title: "More than words", desc: "Matthew 23:1–12 — Count, discover Scripture, find six hidden objects, and follow Michael from seeking praise to honest prayer and loving service.", color: "#176459", sections: 5, emoji: "🤲" },
   { href: "/lessons/davids-lord", image: "/images/lessons/davids-lord/odd-scene.webp", title: "David’s Son, David’s Lord", desc: "Matthew 22:41–46 — Join Michael and Rosie: draw flowers, find 12 Bible words, color and circle four surprising objects, then connect and decode a message.", color: "#17645b", sections: 4, emoji: "👑" },

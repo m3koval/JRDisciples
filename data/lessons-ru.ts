@@ -9,6 +9,7 @@ export interface LessonTopic {
 }
 
 export const lessonTopicsRu: LessonTopic[] = [
+  { href: "/lessons/why-go-so-far", image: "/images/lessons/why-go-so-far/worship-coloring.png", title: "Зачем идти так далеко?", desc: "Матфея 2:1–12 — Иди по следам мудрецов, расшифруй послание, найди десять слов и проложи другой путь. Буклет для печати внутри.", color: "#205e57", sections: 5, emoji: "⭐" },
   { href: "/lessons/clean-inside-outside", image: "/images/lessons/clean-inside-outside/timmy/camel.png", title: "Золотые звёздочки Тимми", desc: "Матфея 23:13–36 — Можно ли спрятать непослушание за религиозными делами? История Тимми, яркие сравнения Иисуса и задания о справедливости, милосердии и верности.", color: "#175546", sections: 5, emoji: "🐪" },
   { href: "/lessons/words-and-deeds", image: "/images/lessons/words-and-deeds/cover.webp", title: "Не только говорить — делать", desc: "Матфея 23:1–12 — Посчитай предметы, найди ответы в Библии и шесть спрятанных вещей. Узнай, как Майкл учился честно приходить к Иисусу и помогать из любви к Богу.", color: "#176459", sections: 5, emoji: "🤲" },
   { href: "/lessons/davids-lord", image: "/images/lessons/davids-lord/odd-scene.webp", title: "Сын Давида и Господь Давида", desc: "Матфея 22:41–46 — Вместе с Мишей и Рози нарисуй цветы, найди 12 слов, раскрась сцену и обведи четыре необычных предмета, затем расшифруй сообщение.", color: "#17645b", sections: 4, emoji: "👑" },

@@ -54,6 +54,7 @@ export const staticPublicPaths = [
   "/lessons/who-is-jesus",
   "/lessons/whose-mark",
   "/lessons/why-did-jesus-come",
+  "/lessons/why-go-so-far",
   "/lessons/words-and-deeds",
   "/memory",
   "/puzzles",
